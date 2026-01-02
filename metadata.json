@@ -1,0 +1,7 @@
+{
+  "name": "Estudio Jurídico Vanderbilt & Asociados",
+  "description": "Una plataforma web de servicios legales de lujo que ofrece asesoría estratégica, gestión de casos corporativos y civiles, y un asistente legal con IA.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
